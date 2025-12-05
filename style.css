@@ -1,0 +1,110 @@
+.hat{
+    font-size: 20px;
+    line-height: 50px;
+}
+.heat{
+    border: 1px solid red;
+    height: 85vh;
+    background-image: url(image/hat.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.heat h1{
+    font-size: 60px;
+}
+.heat button{
+    background: none;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+.roof{
+    border-bottom: 1px solid gray;
+    transform: translateY(-80px);
+}
+.roof img{
+    height: 200px;
+}
+.sect{
+    border: 1px solid black;
+    height: 80vh;
+    background-image: url(image/sect.webp);
+    background-size: cover;
+    background-position: center;
+    
+}
+.sect2{
+    /* border: 1px solid red; */
+    height: 55vh;
+}
+.b{
+    font-size: 30px;
+    text-transform: capitalize;
+}
+.boks{
+    /* border: 1px solid green; */
+    /* width: 25%; */
+    height: 400px;
+}
+.boks img{
+    width: 100%;
+    height: 100%;
+}
+.minsect-1{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/roof3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.minsect-2{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/t-1i1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.minsect-3{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/roof2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.minsect-4{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/t-1i3.avif);
+    background-size: cover;
+    background-position: center;
+}
+.minsect-5{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/t-1i5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.minsect-6{
+    /* border: 1px solid red; */
+    height: 500px;
+    background-image: url(image/roof1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.t-x{
+    /* background: rgb(255,255,255, 0.2); */
+    border-top: 2px solid white;
+}
+.t-x p{
+    color: rgb(252, 249, 249);
+}
+input,textarea{
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid black;
+}
+.sub input{
+    background: rgb(241, 197, 96);
+    border-radius: 50px;
+}
